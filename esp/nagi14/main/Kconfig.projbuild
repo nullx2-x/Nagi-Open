@@ -1,0 +1,10 @@
+menu "Nagi Open"
+config NAGI_WIRELESS_PREVIEW
+    bool "Enable experimental authenticated BLE and HTTPS chat"
+    default n
+    depends on BT_ENABLED && BT_NIMBLE_ENABLED
+    help
+        Requires locally generated device-specific credentials.
+        Radios remain off until enabled over physical USB.
+        Do not enable on production hardware until radio security tests pass.
+endmenu
